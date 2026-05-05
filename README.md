@@ -1,4 +1,4 @@
-# Ethereum Node Infrastructure
+# Ethereum Node Infrastructure and Health Monitoring
 
 Private Ethereum node deployment, monitoring, and development environment built on top of [go-ethereum (geth)](https://github.com/ethereum/go-ethereum) — the official Golang execution layer implementation of the Ethereum protocol.
 
